@@ -1,0 +1,29 @@
+START;1;Пойти на лекцию;LECTURE
+START;2;Остаться дома;HOME
+
+LECTURE;1;Ответить на вопрос преподавателя;ANSWER
+LECTURE;2;Молча записывать материал;NOTES
+
+HOME;1;Поехать в университет;CAMPUS
+HOME;2;Остаться дома и забить;HOME_END
+
+CAMPUS;1;Посетить следующую пару;LECTURE
+CAMPUS;2;Встретиться с друзьями;FRIENDS
+
+ANSWER;1;Выполнить дополнительное задание;PROJECT
+ANSWER;2;Отправиться в столовую;CAFETERIA
+
+NOTES;1;Пойти в библиотеку;LIBRARY
+NOTES;2;Отправиться в столовую;CAFETERIA
+
+PROJECT;1;Выполнить задание сейчас;GOOD_END
+PROJECT;2;Отложить задание и поехать домой;LATE_END
+
+CAFETERIA;1;Пойти в библиотеку;LIBRARY
+CAFETERIA;2;Провести время с друзьями;FRIENDS
+
+LIBRARY;1;Выполнить все задания;GOOD_END
+LIBRARY;2;Отложить работу;LATE_END
+
+FRIENDS;1;Подготовиться к занятиям вместе;GOOD_END
+FRIENDS;2;Отправиться гулять;LATE_END
